@@ -1,0 +1,548 @@
+nohup: ignoring input
+[*] CPU pinning: cores 0-7
+==========================================================
+ Building AB3DMOT Benchmark
+==========================================================
+-- Eigen3:  <eigen3_include_path>
+-- Configuring done
+-- Generating done
+-- Build files have been written to: ./ab3dmot/build
+[100%] Built target ab3dmot_bench
+[OK] Build successful
+==========================================================
+ Starting AB3DMOT Benchmark Evaluation
+ Engines: memory rtlex rocksdb mcap rosbag rosfs sqlite
+ Threads: 1 4 8 16
+ Sequences: 0000 0001 0003 0005 0011 0018
+==========================================================
+
+[1/168] Engine=memory Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_memory_0000_t1/ab3dmot_summary.csv
+
+[2/168] Engine=memory Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_memory_0001_t1/ab3dmot_summary.csv
+
+[3/168] Engine=memory Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_memory_0003_t1/ab3dmot_summary.csv
+
+[4/168] Engine=memory Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_memory_0005_t1/ab3dmot_summary.csv
+
+[5/168] Engine=memory Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_memory_0011_t1/ab3dmot_summary.csv
+
+[6/168] Engine=memory Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_memory_0018_t1/ab3dmot_summary.csv
+
+[7/168] Engine=memory Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0000_t4/ab3dmot_summary.csv
+
+[8/168] Engine=memory Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0001_t4/ab3dmot_summary.csv
+
+[9/168] Engine=memory Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0003_t4/ab3dmot_summary.csv
+
+[10/168] Engine=memory Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0005_t4/ab3dmot_summary.csv
+
+[11/168] Engine=memory Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0011_t4/ab3dmot_summary.csv
+
+[12/168] Engine=memory Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0018_t4/ab3dmot_summary.csv
+
+[13/168] Engine=memory Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0000_t8/ab3dmot_summary.csv
+
+[14/168] Engine=memory Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0001_t8/ab3dmot_summary.csv
+
+[15/168] Engine=memory Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0003_t8/ab3dmot_summary.csv
+
+[16/168] Engine=memory Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0005_t8/ab3dmot_summary.csv
+
+[17/168] Engine=memory Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0011_t8/ab3dmot_summary.csv
+
+[18/168] Engine=memory Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0018_t8/ab3dmot_summary.csv
+
+[19/168] Engine=memory Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0000_t16/ab3dmot_summary.csv
+
+[20/168] Engine=memory Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0001_t16/ab3dmot_summary.csv
+
+[21/168] Engine=memory Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0003_t16/ab3dmot_summary.csv
+
+[22/168] Engine=memory Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0005_t16/ab3dmot_summary.csv
+
+[23/168] Engine=memory Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0011_t16/ab3dmot_summary.csv
+
+[24/168] Engine=memory Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_memory_0018_t16/ab3dmot_summary.csv
+
+[25/168] Engine=rtlex Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0000_t1/ab3dmot_summary.csv
+
+[26/168] Engine=rtlex Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0001_t1/ab3dmot_summary.csv
+
+[27/168] Engine=rtlex Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0003_t1/ab3dmot_summary.csv
+
+[28/168] Engine=rtlex Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0005_t1/ab3dmot_summary.csv
+
+[29/168] Engine=rtlex Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0011_t1/ab3dmot_summary.csv
+
+[30/168] Engine=rtlex Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0018_t1/ab3dmot_summary.csv
+
+[31/168] Engine=rtlex Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0000_t4/ab3dmot_summary.csv
+
+[32/168] Engine=rtlex Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0001_t4/ab3dmot_summary.csv
+
+[33/168] Engine=rtlex Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0003_t4/ab3dmot_summary.csv
+
+[34/168] Engine=rtlex Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0005_t4/ab3dmot_summary.csv
+
+[35/168] Engine=rtlex Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0011_t4/ab3dmot_summary.csv
+
+[36/168] Engine=rtlex Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0018_t4/ab3dmot_summary.csv
+
+[37/168] Engine=rtlex Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0000_t8/ab3dmot_summary.csv
+
+[38/168] Engine=rtlex Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0001_t8/ab3dmot_summary.csv
+
+[39/168] Engine=rtlex Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0003_t8/ab3dmot_summary.csv
+
+[40/168] Engine=rtlex Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0005_t8/ab3dmot_summary.csv
+
+[41/168] Engine=rtlex Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0011_t8/ab3dmot_summary.csv
+
+[42/168] Engine=rtlex Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0018_t8/ab3dmot_summary.csv
+
+[43/168] Engine=rtlex Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0000_t16/ab3dmot_summary.csv
+
+[44/168] Engine=rtlex Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0001_t16/ab3dmot_summary.csv
+
+[45/168] Engine=rtlex Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0003_t16/ab3dmot_summary.csv
+
+[46/168] Engine=rtlex Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0005_t16/ab3dmot_summary.csv
+
+[47/168] Engine=rtlex Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0011_t16/ab3dmot_summary.csv
+
+[48/168] Engine=rtlex Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rtlex_0018_t16/ab3dmot_summary.csv
+
+[49/168] Engine=rocksdb Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0000_t1/ab3dmot_summary.csv
+
+[50/168] Engine=rocksdb Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0001_t1/ab3dmot_summary.csv
+
+[51/168] Engine=rocksdb Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0003_t1/ab3dmot_summary.csv
+
+[52/168] Engine=rocksdb Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0005_t1/ab3dmot_summary.csv
+
+[53/168] Engine=rocksdb Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0011_t1/ab3dmot_summary.csv
+
+[54/168] Engine=rocksdb Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0018_t1/ab3dmot_summary.csv
+
+[55/168] Engine=rocksdb Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0000_t4/ab3dmot_summary.csv
+
+[56/168] Engine=rocksdb Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0001_t4/ab3dmot_summary.csv
+
+[57/168] Engine=rocksdb Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0003_t4/ab3dmot_summary.csv
+
+[58/168] Engine=rocksdb Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0005_t4/ab3dmot_summary.csv
+
+[59/168] Engine=rocksdb Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0011_t4/ab3dmot_summary.csv
+
+[60/168] Engine=rocksdb Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0018_t4/ab3dmot_summary.csv
+
+[61/168] Engine=rocksdb Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0000_t8/ab3dmot_summary.csv
+
+[62/168] Engine=rocksdb Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0001_t8/ab3dmot_summary.csv
+
+[63/168] Engine=rocksdb Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0003_t8/ab3dmot_summary.csv
+
+[64/168] Engine=rocksdb Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0005_t8/ab3dmot_summary.csv
+
+[65/168] Engine=rocksdb Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0011_t8/ab3dmot_summary.csv
+
+[66/168] Engine=rocksdb Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0018_t8/ab3dmot_summary.csv
+
+[67/168] Engine=rocksdb Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0000_t16/ab3dmot_summary.csv
+
+[68/168] Engine=rocksdb Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0001_t16/ab3dmot_summary.csv
+
+[69/168] Engine=rocksdb Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0003_t16/ab3dmot_summary.csv
+
+[70/168] Engine=rocksdb Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0005_t16/ab3dmot_summary.csv
+
+[71/168] Engine=rocksdb Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0011_t16/ab3dmot_summary.csv
+
+[72/168] Engine=rocksdb Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rocksdb_0018_t16/ab3dmot_summary.csv
+
+[73/168] Engine=mcap Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0000_t1/ab3dmot_summary.csv
+
+[74/168] Engine=mcap Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0001_t1/ab3dmot_summary.csv
+
+[75/168] Engine=mcap Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0003_t1/ab3dmot_summary.csv
+
+[76/168] Engine=mcap Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0005_t1/ab3dmot_summary.csv
+
+[77/168] Engine=mcap Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0011_t1/ab3dmot_summary.csv
+
+[78/168] Engine=mcap Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0018_t1/ab3dmot_summary.csv
+
+[79/168] Engine=mcap Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0000_t4/ab3dmot_summary.csv
+
+[80/168] Engine=mcap Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0001_t4/ab3dmot_summary.csv
+
+[81/168] Engine=mcap Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0003_t4/ab3dmot_summary.csv
+
+[82/168] Engine=mcap Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0005_t4/ab3dmot_summary.csv
+
+[83/168] Engine=mcap Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0011_t4/ab3dmot_summary.csv
+
+[84/168] Engine=mcap Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0018_t4/ab3dmot_summary.csv
+
+[85/168] Engine=mcap Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0000_t8/ab3dmot_summary.csv
+
+[86/168] Engine=mcap Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0001_t8/ab3dmot_summary.csv
+
+[87/168] Engine=mcap Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0003_t8/ab3dmot_summary.csv
+
+[88/168] Engine=mcap Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0005_t8/ab3dmot_summary.csv
+
+[89/168] Engine=mcap Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0011_t8/ab3dmot_summary.csv
+
+[90/168] Engine=mcap Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0018_t8/ab3dmot_summary.csv
+
+[91/168] Engine=mcap Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0000_t16/ab3dmot_summary.csv
+
+[92/168] Engine=mcap Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0001_t16/ab3dmot_summary.csv
+
+[93/168] Engine=mcap Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0003_t16/ab3dmot_summary.csv
+
+[94/168] Engine=mcap Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0005_t16/ab3dmot_summary.csv
+
+[95/168] Engine=mcap Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0011_t16/ab3dmot_summary.csv
+
+[96/168] Engine=mcap Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_mcap_0018_t16/ab3dmot_summary.csv
+
+[97/168] Engine=rosbag Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0000_t1/ab3dmot_summary.csv
+
+[98/168] Engine=rosbag Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0001_t1/ab3dmot_summary.csv
+
+[99/168] Engine=rosbag Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0003_t1/ab3dmot_summary.csv
+
+[100/168] Engine=rosbag Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0005_t1/ab3dmot_summary.csv
+
+[101/168] Engine=rosbag Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0011_t1/ab3dmot_summary.csv
+
+[102/168] Engine=rosbag Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0018_t1/ab3dmot_summary.csv
+
+[103/168] Engine=rosbag Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0000_t4/ab3dmot_summary.csv
+
+[104/168] Engine=rosbag Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0001_t4/ab3dmot_summary.csv
+
+[105/168] Engine=rosbag Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0003_t4/ab3dmot_summary.csv
+
+[106/168] Engine=rosbag Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0005_t4/ab3dmot_summary.csv
+
+[107/168] Engine=rosbag Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0011_t4/ab3dmot_summary.csv
+
+[108/168] Engine=rosbag Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0018_t4/ab3dmot_summary.csv
+
+[109/168] Engine=rosbag Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0000_t8/ab3dmot_summary.csv
+
+[110/168] Engine=rosbag Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0001_t8/ab3dmot_summary.csv
+
+[111/168] Engine=rosbag Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0003_t8/ab3dmot_summary.csv
+
+[112/168] Engine=rosbag Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0005_t8/ab3dmot_summary.csv
+
+[113/168] Engine=rosbag Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0011_t8/ab3dmot_summary.csv
+
+[114/168] Engine=rosbag Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0018_t8/ab3dmot_summary.csv
+
+[115/168] Engine=rosbag Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0000_t16/ab3dmot_summary.csv
+
+[116/168] Engine=rosbag Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0001_t16/ab3dmot_summary.csv
+
+[117/168] Engine=rosbag Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0003_t16/ab3dmot_summary.csv
+
+[118/168] Engine=rosbag Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0005_t16/ab3dmot_summary.csv
+
+[119/168] Engine=rosbag Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0011_t16/ab3dmot_summary.csv
+
+[120/168] Engine=rosbag Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosbag_0018_t16/ab3dmot_summary.csv
+
+[121/168] Engine=rosfs Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0000_t1/ab3dmot_summary.csv
+
+[122/168] Engine=rosfs Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0001_t1/ab3dmot_summary.csv
+
+[123/168] Engine=rosfs Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0003_t1/ab3dmot_summary.csv
+
+[124/168] Engine=rosfs Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0005_t1/ab3dmot_summary.csv
+
+[125/168] Engine=rosfs Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0011_t1/ab3dmot_summary.csv
+
+[126/168] Engine=rosfs Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0018_t1/ab3dmot_summary.csv
+
+[127/168] Engine=rosfs Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0000_t4/ab3dmot_summary.csv
+
+[128/168] Engine=rosfs Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0001_t4/ab3dmot_summary.csv
+
+[129/168] Engine=rosfs Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0003_t4/ab3dmot_summary.csv
+
+[130/168] Engine=rosfs Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0005_t4/ab3dmot_summary.csv
+
+[131/168] Engine=rosfs Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0011_t4/ab3dmot_summary.csv
+
+[132/168] Engine=rosfs Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0018_t4/ab3dmot_summary.csv
+
+[133/168] Engine=rosfs Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0000_t8/ab3dmot_summary.csv
+
+[134/168] Engine=rosfs Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0001_t8/ab3dmot_summary.csv
+
+[135/168] Engine=rosfs Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0003_t8/ab3dmot_summary.csv
+
+[136/168] Engine=rosfs Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0005_t8/ab3dmot_summary.csv
+
+[137/168] Engine=rosfs Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0011_t8/ab3dmot_summary.csv
+
+[138/168] Engine=rosfs Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0018_t8/ab3dmot_summary.csv
+
+[139/168] Engine=rosfs Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0000_t16/ab3dmot_summary.csv
+
+[140/168] Engine=rosfs Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0001_t16/ab3dmot_summary.csv
+
+[141/168] Engine=rosfs Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0003_t16/ab3dmot_summary.csv
+
+[142/168] Engine=rosfs Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0005_t16/ab3dmot_summary.csv
+
+[143/168] Engine=rosfs Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0011_t16/ab3dmot_summary.csv
+
+[144/168] Engine=rosfs Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_rosfs_0018_t16/ab3dmot_summary.csv
+
+[145/168] Engine=sqlite Threads=1 Seq=0000 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0000_t1/ab3dmot_summary.csv
+
+[146/168] Engine=sqlite Threads=1 Seq=0001 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0001_t1/ab3dmot_summary.csv
+
+[147/168] Engine=sqlite Threads=1 Seq=0003 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0003_t1/ab3dmot_summary.csv
+
+[148/168] Engine=sqlite Threads=1 Seq=0005 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0005_t1/ab3dmot_summary.csv
+
+[149/168] Engine=sqlite Threads=1 Seq=0011 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0011_t1/ab3dmot_summary.csv
+
+[150/168] Engine=sqlite Threads=1 Seq=0018 Mode=serial
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0018_t1/ab3dmot_summary.csv
+
+[151/168] Engine=sqlite Threads=4 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0000_t4/ab3dmot_summary.csv
+
+[152/168] Engine=sqlite Threads=4 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0001_t4/ab3dmot_summary.csv
+
+[153/168] Engine=sqlite Threads=4 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0003_t4/ab3dmot_summary.csv
+
+[154/168] Engine=sqlite Threads=4 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0005_t4/ab3dmot_summary.csv
+
+[155/168] Engine=sqlite Threads=4 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0011_t4/ab3dmot_summary.csv
+
+[156/168] Engine=sqlite Threads=4 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0018_t4/ab3dmot_summary.csv
+
+[157/168] Engine=sqlite Threads=8 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0000_t8/ab3dmot_summary.csv
+
+[158/168] Engine=sqlite Threads=8 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0001_t8/ab3dmot_summary.csv
+
+[159/168] Engine=sqlite Threads=8 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0003_t8/ab3dmot_summary.csv
+
+[160/168] Engine=sqlite Threads=8 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0005_t8/ab3dmot_summary.csv
+
+[161/168] Engine=sqlite Threads=8 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0011_t8/ab3dmot_summary.csv
+
+[162/168] Engine=sqlite Threads=8 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0018_t8/ab3dmot_summary.csv
+
+[163/168] Engine=sqlite Threads=16 Seq=0000 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0000_t16/ab3dmot_summary.csv
+
+[164/168] Engine=sqlite Threads=16 Seq=0001 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0001_t16/ab3dmot_summary.csv
+
+[165/168] Engine=sqlite Threads=16 Seq=0003 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0003_t16/ab3dmot_summary.csv
+
+[166/168] Engine=sqlite Threads=16 Seq=0005 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0005_t16/ab3dmot_summary.csv
+
+[167/168] Engine=sqlite Threads=16 Seq=0011 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0011_t16/ab3dmot_summary.csv
+
+[168/168] Engine=sqlite Threads=16 Seq=0018 Mode=concurrent
+  [OK] Results appended from ./output/ab3dmot/run_sqlite_0018_t16/ab3dmot_summary.csv
+
+==========================================================
+ AB3DMOT Benchmark Evaluation Complete!
+ Master CSV: ./output/ab3dmot/ab3dmot_benchmark_results.csv
+==========================================================
+
+Preview:
+Engine  Sequence  Threads  Exec_Mode   End2End_Time_s  Writes_per_sec  Reads_per_sec  Avg_Read_Lat_us  P99_Read_Lat_us  Avg_Write_Lat_us  P99_Write_Lat_us  Peak_RAM_MB  Engine_RAM_MB  Avg_CPU_pct  Total_Frames  Total_Tracks  Status
+memory  0000      1        serial      0.005           150172.4        150172.4       1.114            2.303            0.259             0.444             9.19         0.03           100.2        154           16            Success
+memory  0001      1        serial      0.019           166768.3        166768.3       0.824            1.994            0.239             0.413             9.76         0.14           100.0        426           136           Success
+memory  0003      1        serial      0.004           107400.8        107400.8       1.549            3.052            0.322             0.536             8.84         0.02           100.3        144           9             Success
+memory  0005      1        serial      0.009           163592.7        163592.7       1.023            2.189            0.249             0.405             9.36         0.07           100.1        297           41            Success
+memory  0011      1        serial      0.023           164538.0        164538.0       1.023            2.291            0.259             0.415             10.03        0.18           100.0        373           75            Success
+memory  0018      1        serial      0.009           151728.7        151728.7       1.198            2.302            0.270             0.444             9.26         0.07           100.1        339           22            Success
+memory  0000      4        concurrent  0.012           59141.5         59141.5        18.711           84.164           3.644             29.633            9.45         0.03           216.2        154           16            Success
+memory  0001      4        concurrent  0.033           95157.2         95157.2        15.664           66.349           1.893             33.494            11.62        0.14           240.0        426           136           Success
+memory  0003      4        concurrent  0.007           52541.6         52541.6        15.087           56.235           3.944             32.638            9.29         0.02           235.9        144           9             Success
+memory  0005      4        concurrent  0.021           72603.9         72603.9        18.040           65.813           2.432             28.728            9.70         0.07           238.9        297           41            Success
+memory  0011      4        concurrent  0.040           95617.3         95617.3        21.229           84.222           2.732             53.946            10.31        0.18           242.3        373           75            Success
+memory  0018      4        concurrent  0.022           65194.9         65194.9        19.526           65.715           3.069             30.352            10.96        0.07           225.3        339           22            Success
+memory  0000      8        concurrent  0.013           53694.9         53694.9        40.017           226.190          5.118             89.627            9.50         0.03           233.1        154           16            Success
+memory  0001      8        concurrent  0.043           73345.0         73345.0        22.541           90.920           2.017             29.863            11.38        0.14           274.9        426           136           Success
+memory  0003      8        concurrent  0.009           42433.4         42433.4        21.787           264.668          5.663             58.521            9.71         0.02           282.5        144           9             Success
+memory  0005      8        concurrent  0.023           66738.6         66738.6        21.971           102.211          3.426             34.686            10.93        0.07           284.9        297           41            Success
+memory  0011      8        concurrent  0.048           79668.5         79668.5        36.770           135.082          3.408             62.395            10.32        0.18           265.4        373           75            Success
+memory  0018      8        concurrent  0.033           42991.5         42991.5        29.799           256.172          3.910             45.283            10.80        0.07           190.5        339           22            Success
+memory  0000      16       concurrent  0.027           26163.3         26163.3        50.345           708.922          6.296             138.041           10.77        0.03           193.6        154           16            Success

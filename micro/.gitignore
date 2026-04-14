@@ -1,0 +1,9 @@
+build
+install
+*.csv
+output
+logs
+results
+*.pdf
+*.txt
+tmp*

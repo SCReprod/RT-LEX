@@ -1,0 +1,6 @@
+build
+*.csv
+*.pdf
+*.png
+*.log
+tmp

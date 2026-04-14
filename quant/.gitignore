@@ -1,0 +1,13 @@
+logs
+results
+
+*.pdf
+*.png
+*.csv
+*.log
+
+tmp
+
+build
+baselines
+

@@ -1,0 +1,10 @@
+build
+target
+output
+*.csv
+*.pdf
+*.png
+tmp
+*.log
+log
+data
